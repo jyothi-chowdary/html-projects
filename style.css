@@ -1,0 +1,95 @@
+
+.navbar{
+    text-align: center;
+    position: sticky;
+    top:0;
+    background-color:black;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 0;
+    z-index: 0;
+}
+.container{
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 40px,auto;
+}
+.card{
+    width: 250px;
+    height:200px;
+    border: 4px,solid,skyblue;
+    margin: 10px;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+    
+    
+}
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+.box1{
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-image: url("jyothi.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+.box2{
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-image: url("jyothi7.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+.box3{
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-image: url("jyothi3.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+.box4{
+    height: 100px;
+    width: 100px;
+    margin: auto;
+    background-image: url("jyothi8.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+button{
+    background-color: red;
+    color: white;
+    border-radius: 40px;
+    position: relative;
+    left: 130px;
+}
+.chat{
+    width: 55px;
+    height: 55px;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    margin: auto;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    left: 1200px;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   font-size: 25px;
+   cursor: pointer;
+   transition: 0.3s;
+}
